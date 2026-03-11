@@ -7,5 +7,5 @@ def home():
 
 @app.route('/about')
 def home():
-    return "hakkımızda "
+    return "hakkımızda"
 
